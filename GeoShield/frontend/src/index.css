@@ -1,0 +1,115 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #050a18;
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(34, 211, 238, 0.09), transparent 36%),
+      radial-gradient(circle at 88% 15%, rgba(139, 92, 246, 0.08), transparent 34%),
+      radial-gradient(circle at 50% 95%, rgba(20, 184, 166, 0.07), transparent 40%),
+      linear-gradient(rgba(34, 211, 238, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34, 211, 238, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    background-attachment: fixed;
+    color: #e2e8f0;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #060d1f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(34, 211, 238, 0.25);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.45);
+  }
+}
+
+@layer components {
+  .holo-card {
+    @apply rounded-xl border border-cyan-400/20 bg-[#0b1630]/80 backdrop-blur-md shadow-holo-md;
+  }
+  .holo-card-subtle {
+    @apply rounded-xl border border-slate-700/60 bg-[#091227]/75 backdrop-blur-sm;
+  }
+  .holo-input {
+    @apply w-full rounded-lg border border-cyan-500/25 bg-[#060e20]/90 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:border-cyan-400 focus:outline-none focus:ring-1 focus:ring-cyan-400/40 transition;
+  }
+  .holo-select {
+    @apply rounded-lg border border-cyan-500/25 bg-[#060e20]/95 px-3 py-2 text-sm text-slate-100 focus:border-cyan-400 focus:outline-none focus:ring-1 focus:ring-cyan-400/40 transition;
+  }
+}
+
+.leaflet-container {
+  background: #060e20 !important;
+  font-family: Inter, system-ui, sans-serif !important;
+}
+
+.gs-dark-osm-map .leaflet-tile-pane {
+  filter: invert(94%) hue-rotate(190deg) brightness(84%) contrast(94%) saturate(125%);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: rgba(8, 17, 38, 0.96) !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(34, 211, 238, 0.32) !important;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.85) !important;
+  border-radius: 10px !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(6, 14, 32, 0.82) !important;
+  color: #94a3b8 !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #38bdf8 !important;
+}
+
+.gs-pulse-marker {
+  position: relative;
+  width: 18px;
+  height: 18px;
+}
+
+.gs-pulse-core {
+  position: absolute;
+  inset: 3px;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 10px currentColor;
+}
+
+.gs-pulse-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 2px solid currentColor;
+  animation: gs-marker-pulse 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes gs-marker-pulse {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.9;
+  }
+  75% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}

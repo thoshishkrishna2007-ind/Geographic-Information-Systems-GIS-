@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "name": "geoshield_demo_import_sample",
+  "metadata": {
+    "description": "Synthetic demonstration GeoJSON dataset for testing GeoShield Geographic Data Import",
+    "is_demo_data": true
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DEMO IMPORT: Ibrahimpatnam River Gauge Surge",
+        "category": "Flood",
+        "district": "Vijayawada",
+        "occurred_at": "2026-12-23T09:00:00Z",
+        "severity": "High",
+        "status": "Active",
+        "description": "Synthetic GeoJSON import test record near Krishna river convergence.",
+        "data_source": "DEMO DATA (GeoJSON Sample Import)",
+        "affected_population": 3400
+      },
+      "geometry": { "type": "Point", "coordinates": [80.5250, 16.5880] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DEMO IMPORT: Kothapeta Delta Waterlogging",
+        "category": "Flood",
+        "district": "Konaseema",
+        "occurred_at": "2026-12-23T11:30:00Z",
+        "severity": "Moderate",
+        "status": "Monitoring",
+        "description": "Synthetic GeoJSON import test record in central Konaseema delta.",
+        "data_source": "DEMO DATA (GeoJSON Sample Import)",
+        "affected_population": 2150
+      },
+      "geometry": { "type": "Point", "coordinates": [81.8940, 16.7160] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DEMO IMPORT: Pedana Coastal Squall Report",
+        "category": "Cyclone",
+        "district": "Krishna",
+        "occurred_at": "2026-12-22T20:15:00Z",
+        "severity": "High",
+        "status": "Active",
+        "description": "Synthetic GeoJSON import test record near Pedana coastal belt.",
+        "data_source": "DEMO DATA (GeoJSON Sample Import)",
+        "affected_population": 4800
+      },
+      "geometry": { "type": "Point", "coordinates": [81.1480, 16.2590] }
+    }
+  ]
+}

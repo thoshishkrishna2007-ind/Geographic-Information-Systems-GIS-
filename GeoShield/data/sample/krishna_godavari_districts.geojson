@@ -1,0 +1,228 @@
+{
+  "type": "FeatureCollection",
+  "name": "krishna_godavari_districts",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "metadata": {
+    "region": "Andhra Pradesh — Krishna-Godavari Basin",
+    "source": "Simplified open administrative polygons derived from Natural Earth / geoBoundaries reference extents for local demonstration",
+    "license": "Open Academic / CC-BY-4.0 compatible reference geometry",
+    "is_demo_data": true
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-VJA",
+        "name": "Vijayawada",
+        "official_name": "NTR District (Vijayawada Urban & Basin)",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 16.5193,
+        "centroid_lon": 80.6305,
+        "area_sq_km": 3316.0,
+        "population": 2218591,
+        "elevation_m": 23.0,
+        "coastal_exposure": 0.25,
+        "river_basin_exposure": 0.92,
+        "baseline_exposure_index": 74.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [80.20, 16.46], [80.42, 16.43], [80.68, 16.42], [80.86, 16.49],
+          [80.89, 16.68], [80.78, 16.88], [80.52, 16.95], [80.26, 16.88],
+          [80.12, 16.72], [80.14, 16.56], [80.20, 16.46]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-GNT",
+        "name": "Guntur",
+        "official_name": "Guntur District",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 16.2991,
+        "centroid_lon": 80.4573,
+        "area_sq_km": 2443.0,
+        "population": 2091075,
+        "elevation_m": 32.0,
+        "coastal_exposure": 0.35,
+        "river_basin_exposure": 0.72,
+        "baseline_exposure_index": 62.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [80.15, 16.08], [80.50, 16.04], [80.76, 16.12], [80.82, 16.32],
+          [80.68, 16.42], [80.42, 16.43], [80.20, 16.46], [80.08, 16.30],
+          [80.15, 16.08]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-KRS",
+        "name": "Krishna",
+        "official_name": "Krishna District (Machilipatnam Coastal Delta)",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 16.2350,
+        "centroid_lon": 81.0750,
+        "area_sq_km": 3775.0,
+        "population": 1735079,
+        "elevation_m": 11.0,
+        "coastal_exposure": 0.90,
+        "river_basin_exposure": 0.88,
+        "baseline_exposure_index": 84.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [80.76, 16.12], [80.92, 15.88], [81.18, 15.98], [81.36, 16.22],
+          [81.32, 16.45], [81.10, 16.52], [80.86, 16.49], [80.82, 16.32],
+          [80.76, 16.12]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-ELR",
+        "name": "Eluru",
+        "official_name": "Eluru District (Kolleru Basin)",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 16.7550,
+        "centroid_lon": 81.1250,
+        "area_sq_km": 6679.0,
+        "population": 2071700,
+        "elevation_m": 22.0,
+        "coastal_exposure": 0.30,
+        "river_basin_exposure": 0.85,
+        "baseline_exposure_index": 68.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [80.86, 16.49], [81.10, 16.52], [81.38, 16.62], [81.50, 16.86],
+          [81.46, 17.18], [81.18, 17.26], [80.86, 17.08], [80.78, 16.88],
+          [80.89, 16.68], [80.86, 16.49]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-WGD",
+        "name": "West Godavari",
+        "official_name": "West Godavari District (Bhimavaram)",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 16.5850,
+        "centroid_lon": 81.5650,
+        "area_sq_km": 2178.0,
+        "population": 1779935,
+        "elevation_m": 9.0,
+        "coastal_exposure": 0.78,
+        "river_basin_exposure": 0.90,
+        "baseline_exposure_index": 79.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [81.32, 16.45], [81.58, 16.36], [81.76, 16.44], [81.80, 16.68],
+          [81.66, 16.86], [81.50, 16.86], [81.38, 16.62], [81.32, 16.45]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-RJM",
+        "name": "Rajamahendravaram",
+        "official_name": "Rajamahendravaram (Godavari River Corridor)",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 17.0150,
+        "centroid_lon": 81.7800,
+        "area_sq_km": 1950.0,
+        "population": 1412000,
+        "elevation_m": 18.0,
+        "coastal_exposure": 0.28,
+        "river_basin_exposure": 0.95,
+        "baseline_exposure_index": 76.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [81.50, 16.86], [81.66, 16.86], [81.94, 16.88], [81.98, 17.10],
+          [81.84, 17.26], [81.58, 17.24], [81.46, 17.18], [81.50, 16.86]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-EGD",
+        "name": "East Godavari",
+        "official_name": "East Godavari & Kakinada Basin",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 17.0550,
+        "centroid_lon": 82.1350,
+        "area_sq_km": 3019.0,
+        "population": 1832332,
+        "elevation_m": 14.0,
+        "coastal_exposure": 0.85,
+        "river_basin_exposure": 0.82,
+        "baseline_exposure_index": 78.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [81.94, 16.88], [82.22, 16.86], [82.38, 17.04], [82.32, 17.28],
+          [82.06, 17.34], [81.84, 17.26], [81.98, 17.10], [81.94, 16.88]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "AP-KNS",
+        "name": "Konaseema",
+        "official_name": "Dr. B.R. Ambedkar Konaseema District",
+        "state": "Andhra Pradesh",
+        "region": "Krishna-Godavari Basin",
+        "centroid_lat": 16.6150,
+        "centroid_lon": 82.0150,
+        "area_sq_km": 2083.0,
+        "population": 1719093,
+        "elevation_m": 6.0,
+        "coastal_exposure": 0.96,
+        "river_basin_exposure": 0.96,
+        "baseline_exposure_index": 91.0,
+        "boundary_source": "Simplified ADM2 Reference (Natural Earth / geoBoundaries)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [81.76, 16.44], [82.02, 16.38], [82.26, 16.52], [82.32, 16.74],
+          [82.22, 16.86], [81.94, 16.88], [81.80, 16.68], [81.76, 16.44]
+        ]]
+      }
+    }
+  ]
+}
