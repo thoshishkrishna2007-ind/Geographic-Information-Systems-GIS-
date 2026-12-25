@@ -1,4 +1,4 @@
-"""Package a clean GeoShield source-code ZIP archive excluding heavy build/venv caches."""
+"""Package a clean GeoShield source-code ZIP archive excluding build, venv, and runtime DB files."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ EXCLUDE_DIRS = {
     "dist",
     ".git",
 }
-EXCLUDE_SUFFIXES = {".db-wal", ".db-shm", ".pyc", ".pyo", ".log"}
+EXCLUDE_SUFFIXES = {".db", ".db-wal", ".db-shm", ".pyc", ".pyo", ".log"}
 
 
 def main() -> None:
