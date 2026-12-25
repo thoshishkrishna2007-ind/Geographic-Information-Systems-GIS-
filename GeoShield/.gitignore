@@ -18,6 +18,8 @@ frontend/.vite/
 # Environment & Local DB
 .env
 *.db
+*.db-wal
+*.db-shm
 *.sqlite
 *.sqlite3
 
